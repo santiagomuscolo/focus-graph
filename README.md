@@ -5,9 +5,9 @@
 ### Installation
 
 ```bash
-npm install focus-graph
+npm install @santimuscolo/focus-graph
 # or
-pnpm add focus-graph
+pnpm add @santimuscolo/focus-graph
 ```
 
 Peer dependency: React 18 or 19.
