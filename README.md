@@ -17,7 +17,7 @@ Peer dependency: React 18 or 19.
 Wrap your app (or the part that uses the graph) with `FocusProvider`. Register focusable elements with `useFocusNode` and connect them with `graph.connect`.
 
 ```tsx
-import { FocusProvider, useFocusNode, useFocusGraph } from 'focus-graph'
+import { FocusProvider, useFocusNode, useFocusGraph } from '@santimuscolo/focus-graph'
 
 function Buttons() {
   const refA = useFocusNode({ id: 'btn-a' })
@@ -126,7 +126,7 @@ import {
   __FOCUS_GRAPH_DEBUG__,
   FocusDebugOverlay,
   FocusGraphInspector,
-} from 'focus-graph'
+} from '@santimuscolo/focus-graph'
 
 {
   __FOCUS_GRAPH_DEBUG__ && (
